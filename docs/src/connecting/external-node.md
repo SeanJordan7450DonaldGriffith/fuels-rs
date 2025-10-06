@@ -27,3 +27,5 @@ If you want to connect to another node just change the URL or IP and port. For e
 ```rust,ignore
 {{#include ../../../examples/providers/src/lib.rs:local_node_address}}
 ```
+
+<!-- Auto-update: 2025-10-06T21:48:35.027659 -->
